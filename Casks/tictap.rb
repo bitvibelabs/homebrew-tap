@@ -7,8 +7,6 @@ cask "tictap" do
   desc "Scroll-wheel haptics and click sounds for the trackpad"
   homepage "https://github.com/bitvibelabs/TicTap"
 
-  depends_on macos: ">= :sonoma"
-
   app "TicTap.app"
 
   caveats <<~EOS
