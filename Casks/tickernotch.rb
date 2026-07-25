@@ -4,7 +4,7 @@ cask "tickernotch" do
 
   url "https://bitvibelabs.com/tickernotch/TickerNotch-v#{version}.dmg"
   name "TickerNotch"
-  desc "Live tickers, news, weather and social counters beside the MacBook notch"
+  desc "Tickers, news, weather and social counters beside the notch or in the menu bar"
   homepage "https://bitvibelabs.com/tickernotch/"
 
   livecheck do
