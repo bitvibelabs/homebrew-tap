@@ -1,6 +1,6 @@
 cask "tickernotch" do
-  version "1.3.0"
-  sha256 "a4e8db3287ea4dd53deb98c167940e58b77a154a8bdd1787d85bb949aa70e1c7"
+  version "1.4.0"
+  sha256 "c945f8b9d06f2dcf5eeb86061943d7312bd476be1240d442db6e78d7d7b87559"
 
   url "https://bitvibelabs.com/tickernotch/TickerNotch-v#{version}.dmg"
   name "TickerNotch"
